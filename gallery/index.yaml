@@ -1,4 +1,20 @@
 ---
+- name: audioldm2
+  url: github:mudler/LocalAI/gallery/audioldm2.yaml@master
+  urls:
+    - https://huggingface.co/cvssp/audioldm2
+    - https://github.com/haoheliu/AudioLDM2
+  description: |
+    AudioLDM 2 generates sound effects, music, and speech from natural-language
+    descriptions through the diffusers backend and LocalAI sound-generation API.
+  license: cc-by-nc-sa-4.0
+  tags:
+    - audio
+    - sound-generation
+    - text-to-audio
+    - diffusers
+    - gpu
+  last_checked: "2026-08-13"
 - &qwen3-8-27b
   name: "qwen3.8-27b-q4"
   variants:
